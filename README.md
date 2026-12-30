@@ -9,7 +9,7 @@ A Gorilla Tag PC mod that keeps the game at midnight and removes its 144 FPS cap
 ## Install
 
 1. Install [BepInEx 5](https://github.com/BepInEx/BepInEx/releases) for Gorilla Tag on PC.
-2. Download `build/AlwaysNight.dll` and put it in `Gorilla Tag\BepInEx\plugins`.
+2. Download `AlwaysNight.dll` from [Releases](../../releases/latest) and put it in `Gorilla Tag\BepInEx\plugins`.
 3. Start the game.
 
 ## Build it yourself
